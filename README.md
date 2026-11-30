@@ -1,7 +1,7 @@
 # ⚡ Phantom Power for Home Assistant
 
 [![hacs_badge](https://img.shields.io/badge/HACS-Custom-orange.svg)](https://github.com/hacs/default)
-[![Version](https://img.shields.io/badge/version-v0.1.0--alpha.2-blue.svg)](docs/RELEASE_NOTES_v0.1.0-alpha.2.md)
+[![Version](https://img.shields.io/badge/version-v0.1.0--beta.1-blue.svg)](docs/RELEASE_NOTES_v0.1.0-beta.1.md)
 [![License: LGPL-3.0](https://img.shields.io/badge/License-LGPL--3.0-blue.svg)](LICENSE)
 
 **Phantom Power** is a Home Assistant custom component that generates synthetic power (Watts) and cumulative energy (kWh) tracking for devices that do not report their own power usage (dumb switches, dimmers, fans, appliances, and smart plugs).
@@ -55,11 +55,11 @@ Phantom Power includes an interactive visual web editor to inspect your existing
 ### Manual Installation via `install` Script
 From the repository directory, run:
 ```bash
-./install /path/to/homeassistant/config
+./scripts/install /path/to/homeassistant/config
 ```
 To perform the copy operation, add `go`:
 ```bash
-./install go /path/to/homeassistant/config
+./scripts/install go /path/to/homeassistant/config
 ```
 
 ---

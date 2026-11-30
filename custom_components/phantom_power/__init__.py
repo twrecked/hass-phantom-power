@@ -30,7 +30,7 @@ from .const import (
     default_config_file,
 )
 
-__version__ = "0.1.0-alpha.2"
+__version__ = "0.1.0-beta.1"
 
 _LOGGER = logging.getLogger(__name__)
 

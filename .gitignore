@@ -25,3 +25,4 @@ update-repo
 phantom-power-editor/.gcloudignore
 google-cloud-sdk/
 AGENTS*.md
+!examples/AGENTS.config.md

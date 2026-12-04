@@ -1,3 +1,12 @@
+0.1.0:
+  Initial general availability (GA) stable release of Phantom Power.
+  Synthetic power simulation with linear dimmer (brightness 0-255) and fan speed scaling.
+  Riemann sum energy accumulation (dual-engine state change and periodic tick) with state restoration.
+  Automatic device registry linking for power and energy entities.
+  Power groups with dynamic aggregate wattage and member diagnostics.
+  Multi-state rules and attribute matching with realistic electrical variance simulation.
+  Visual web editor integration with candidate entity discovery and bidirectional webhook sync.
+
 0.1.0-beta.1:
   Promote Phantom Power to beta status.
   Add comprehensive AI agent configuration instructions in examples/AGENTS.config.md.
